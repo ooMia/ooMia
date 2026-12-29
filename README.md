@@ -1,75 +1,57 @@
 <div align="center">
 
-<!-- 방문자 수 -->
+<h1>ooMia</h1>
+
+<p>풀스택 개발자<br/>
+<strong>AI 에이전트가 안전하게 일하고, 사람이 그 결과를 확인할 수 있는 환경을 만든다</strong></p>
+
 <p>
-  <img src="https://hits.oomia.click/" alt="hits"/>
+  <a href="https://oomia.github.io/portfolio/">포트폴리오</a> ·
+  <a href="https://oomia.github.io/">개발 기록</a> ·
+  <a href="https://github.com/ooMia/TIL">TIL (지식·플레이북)</a> ·
+  <a href="https://solved.ac/hs1891179">solved.ac</a>
 </p>
 
-<!-- GitHub Stats Card (all-time, 13 metrics) -->
-<img src="https://ghstats.dev/api/card?username=oomia&theme=ayu&alltime=true" alt="GitHub Stats"/>
+<img src="https://hits.oomia.click/" alt="방문자 수"/>
 
-<!-- Mini Badges -->
-<!-- <p>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=stars&style=for-the-badge" alt="Stars"/>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=commits&style=for-the-badge" alt="Commits"/>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=prs&style=for-the-badge" alt="PRs"/>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=issues&style=for-the-badge" alt="Issues"/>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=streak&style=for-the-badge" alt="Streak"/>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=followers&style=for-the-badge" alt="Followers"/>
-  <img src="https://ghstats.dev/api/mini?username=oomia&metric=contributions&style=for-the-badge" alt="Contributions"/>
-</p> -->
+<h3>Skills</h3>
 
-<!-- Skills -->
-<section>
-  <h3>🚀 Skills</h3>
-  <img src="https://ghstats.dev/api/langs?username=oomia&theme=ayu&max_langs=12" alt="Top Languages"/>
-  <table>
-    <tr align="center">
-      <td><h3>🖥 Main Skills</h3></td>
-      <td>
-        <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
-        <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-      </td>
-    </tr>
-    <tr align="center">
-      <td><h3>🧑‍🎓 Sub Skills</h3></td>
-      <td>
-        <img src="https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white"/>
-        <img src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-      </td>
-    </tr>
-  </table>
-</section>
+<table>
+  <tr align="center">
+    <th>Main</th>
+    <td>
+      <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot"/>
+      <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+      <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+    </td>
+  </tr>
+  <tr align="center">
+    <th>Sub</th>
+    <td>
+      <img src="https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity"/>
+      <img src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
+      <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+    </td>
+  </tr>
+</table>
 
-<!-- Activity -->
-<section>
-  <h3>📊 Activity</h3>
-  <table border="0">
-    <tr align="center">
-      <td>
-        <img src="https://ghstats.dev/api/sparkline?username=oomia&days=90&width=700" alt="Activity (90d)"/>
-      </td>
-    </tr>
-    <tr align="center">
-      <td>
-        <img src="https://streak-stats.demolab.com?user=oomia&theme=dark&card_width=700" alt="GitHub Streak"/>
-      </td>
-    </tr>
-    <tr align="center">    
-      <td>
-        <a href="https://solved.ac/hs1891179">
-          <img src="https://github-readme-solvedac.hyp3rflow.vercel.app/api/?handle=hs1891179" alt="Solved.ac Profile"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-</section>
+<h3>Activity</h3>
 
-</div>   
+<img src="https://streak-stats.demolab.com?user=oomia&theme=dark&card_width=700" alt="GitHub 연속 기여 기록"/>
+
+<details>
+<summary>GitHub 통계 더 보기</summary>
+<br/>
+<img src="https://ghstats.dev/api/card?username=oomia&theme=ayu&alltime=true" alt="GitHub 전체 통계"/>
+<br/>
+<img src="https://ghstats.dev/api/langs?username=oomia&theme=ayu&max_langs=12" alt="많이 쓴 언어"/>
+<br/>
+<img src="https://ghstats.dev/api/sparkline?username=oomia&days=90&width=700" alt="최근 90일 활동"/>
+</details>
+
+</div>
